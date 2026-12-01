@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>CampusCloud | Student Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="CampusCloud home">
+        <span class="brand-mark">C</span>
+        <span>Campus<span class="brand-light">Cloud</span></span>
+      </a>
+
+      <div class="side-label">WORKSPACE</div>
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-link active" data-page="overview"><span class="nav-icon">▦</span> Overview</button>
+        <button class="nav-link" data-page="courses"><span class="nav-icon">▤</span> My courses</button>
+        <button class="nav-link" data-page="assignments"><span class="nav-icon">☑</span> Assignments <span class="nav-count">3</span></button>
+        <button class="nav-link" data-page="lectures"><span class="nav-icon">▷</span> Lectures</button>
+        <button class="nav-link" data-page="files"><span class="nav-icon">▧</span> Files</button>
+      </nav>
+
+      <div class="side-label side-label-spaced">PREFERENCES</div>
+      <nav class="nav-list">
+        <button class="nav-link" data-page="notifications"><span class="nav-icon">♧</span> Notifications <span class="notification-dot"></span></button>
+        <button class="nav-link" data-page="settings"><span class="nav-icon">⚙</span> Settings</button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="cloud-card">
+          <div class="cloud-icon">☁</div>
+          <strong>Cloud sync active</strong>
+          <p>Your learning materials are up to date.</p>
+          <div class="sync-line"><span></span></div>
+          <small>Last synced just now</small>
+        </div>
+        <div class="profile">
+          <div class="avatar">AS</div>
+          <div class="profile-text"><strong>Alex Student</strong><small>Student account</small></div>
+          <span class="profile-more">···</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+        <div class="breadcrumb">Workspace <span>/</span> <strong id="pageTitle">Overview</strong></div>
+        <div class="top-actions">
+          <div class="sync-status"><span class="online-dot"></span> All changes synced</div>
+          <button class="icon-button" id="notificationButton" aria-label="Notifications">♧<i></i></button>
+          <div class="avatar top-avatar">AS</div>
+        </div>
+      </header>
+
+      <section class="page active-page" id="overviewPage">
+        <div class="welcome-row">
+          <div>
+            <p class="eyebrow">TUESDAY, DECEMBER 1, 2026</p>
+            <h1>Good evening, Alex <span class="wave">✦</span></h1>
+            <p class="subheading">Here’s what’s happening with your learning today.</p>
+          </div>
+          <button class="primary-button" id="viewAssignments">View assignments <span>→</span></button>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-icon purple">▤</span><span class="stat-trend">This semester</span></div>
+            <strong class="stat-number">06</strong><span class="stat-label">Enrolled courses</span>
+            <div class="stat-foot">Keep up your learning progress</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-icon orange">☑</span><span class="pill-warning">Needs attention</span></div>
+            <strong class="stat-number">03</strong><span class="stat-label">Pending assignments</span>
+            <div class="stat-foot"><span class="text-orange">2 due this week</span></div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-icon blue">◷</span><span class="stat-trend">Coming up</span></div>
+            <strong class="stat-number">02</strong><span class="stat-label">Upcoming quizzes</span>
+            <div class="stat-foot">Your next quiz is in 2 days</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-icon green">☁</span><span class="pill-success">Up to date</span></div>
+            <strong class="stat-number">100%</strong><span class="stat-label">Cloud synchronization</span>
+            <div class="stat-foot">Files available across your devices</div>
+          </article>
+        </div>
+
+        <div class="content-grid">
+          <section class="panel deadlines-panel">
+            <div class="panel-heading">
+              <div><h2>Pending assignments</h2><p>Don’t miss your upcoming deadlines.</p></div>
+              <button class="text-button" data-go="assignments">View all <span>→</span></button>
+            </div>
+            <div class="assignment-list">
+              <article class="assignment-item">
+                <div class="course-symbol lilac">AI</div>
+                <div class="assignment-info"><strong>Neural Network Implementation</strong><span>Artificial Intelligence · Practical</span></div>
+                <div class="due-date"><strong>Dec 03</strong><span>2 days left</span></div>
+                <span class="priority high">Urgent</span>
+              </article>
+              <article class="assignment-item">
+                <div class="course-symbol peach">DS</div>
+                <div class="assignment-info"><strong>Data Cleaning Report</strong><span>Data Science · Assignment 02</span></div>
+                <div class="due-date"><strong>Dec 05</strong><span>4 days left</span></div>
+                <span class="priority medium">Soon</span>
+              </article>
+              <article class="assignment-item">
+                <div class="course-symbol mint">OS</div>
+                <div class="assignment-info"><strong>Process Management Exercises</strong><span>Operating Systems · Homework</span></div>
+                <div class="due-date"><strong>Dec 08</strong><span>7 days left</span></div>
+                <span class="priority low">Upcoming</span>
+              </article>
+            </div>
+          </section>
+
+          <section class="panel activity-panel">
+            <div class="panel-heading">
+              <div><h2>Recent activity</h2><p>Latest updates from your courses.</p></div>
+              <button class="more-button" aria-label="More activity">···</button>
+            </div>
+            <div class="activity-list">
+              <div class="activity-item"><span class="activity-icon purple">▤</span><div><strong>New lecture uploaded</strong><p>Introduction to Neural Networks</p><small>Artificial Intelligence · 18 min ago</small></div><span class="activity-new"></span></div>
+              <div class="activity-item"><span class="activity-icon orange">☑</span><div><strong>New assignment posted</strong><p>Data Cleaning Report</p><small>Data Science · 2 hours ago</small></div><span class="activity-new"></span></div>
+              <div class="activity-item"><span class="activity-icon blue">▧</span><div><strong>New course file added</strong><p>Week 6 - Lecture Slides.pdf</p><small>Operating Systems · Yesterday</small></div></div>
+            </div>
+            <button class="full-width-button" data-go="notifications">See all notifications</button>
+          </section>
+        </div>
+
+        <section class="panel courses-panel">
+          <div class="panel-heading">
+            <div><h2>Your courses</h2><p>Quick access to your learning spaces.</p></div>
+            <button class="text-button" data-go="courses">All courses <span>→</span></button>
+          </div>
+          <div class="course-grid">
+            <article class="course-card"><div class="course-card-top"><span class="course-badge lilac">AI</span><span class="course-menu">···</span></div><span class="course-category">COMPUTER SCIENCE</span><h3>Artificial Intelligence</h3><p>Dr. Tareq AlTalmas</p><div class="course-progress"><span style="width:72%"></span></div><div class="course-meta"><span>Course progress</span><strong>72%</strong></div></article>
+            <article class="course-card"><div class="course-card-top"><span class="course-badge peach">DS</span><span class="course-menu">···</span></div><span class="course-category">DATA & ANALYTICS</span><h3>Data Science</h3><p>Dr. Sara Khalil</p><div class="course-progress"><span class="progress-orange" style="width:58%"></span></div><div class="course-meta"><span>Course progress</span><strong>58%</strong></div></article>
+            <article class="course-card"><div class="course-card-top"><span class="course-badge mint">OS</span><span class="course-menu">···</span></div><span class="course-category">COMPUTER SCIENCE</span><h3>Operating Systems</h3><p>Dr. Omar Hassan</p><div class="course-progress"><span class="progress-green" style="width:84%"></span></div><div class="course-meta"><span>Course progress</span><strong>84%</strong></div></article>
+          </div>
+        </section>
+        <footer class="footer-note">CampusCloud <span>·</span> Student learning, organized in one place.</footer>
+      </section>
+
+      <section class="page" id="coursesPage">
+        <div class="page-heading"><div><p class="eyebrow">YOUR LEARNING SPACE</p><h1>My courses</h1><p class="subheading">All your enrolled courses in one place.</p></div></div>
+        <div class="simple-grid">
+          <article class="course-card"><span class="course-badge lilac">AI</span><span class="course-category">COMPUTER SCIENCE</span><h3>Artificial Intelligence</h3><p>Dr. Tareq AlTalmas</p><div class="course-progress"><span style="width:72%"></span></div><div class="course-meta"><span>Course progress</span><strong>72%</strong></div></article>
+          <article class="course-card"><span class="course-badge peach">DS</span><span class="course-category">DATA & ANALYTICS</span><h3>Data Science</h3><p>Dr. Sara Khalil</p><div class="course-progress"><span class="progress-orange" style="width:58%"></span></div><div class="course-meta"><span>Course progress</span><strong>58%</strong></div></article>
+          <article class="course-card"><span class="course-badge mint">OS</span><span class="course-category">COMPUTER SCIENCE</span><h3>Operating Systems</h3><p>Dr. Omar Hassan</p><div class="course-progress"><span class="progress-green" style="width:84%"></span></div><div class="course-meta"><span>Course progress</span><strong>84%</strong></div></article>
+          <article class="course-card"><span class="course-badge blue-bg">NW</span><span class="course-category">NETWORKING</span><h3>Computer Networks</h3><p>Dr. Lina Youssef</p><div class="course-progress"><span style="width:46%"></span></div><div class="course-meta"><span>Course progress</span><strong>46%</strong></div></article>
+        </div>
+      </section>
+
+      <section class="page" id="assignmentsPage">
+        <div class="page-heading"><div><p class="eyebrow">STAY ON TRACK</p><h1>Assignments</h1><p class="subheading">A clear overview of work you still need to submit.</p></div><span class="pill-warning large-pill">3 pending</span></div>
+        <div class="filter-row"><div class="search-box">⌕ <input id="assignmentSearch" type="search" placeholder="Search assignments..."></div><select id="assignmentFilter"><option value="all">All statuses</option><option value="urgent">Due soon</option><option value="upcoming">Upcoming</option></select></div>
+        <div class="panel table-panel"><div class="table-wrap"><table><thead><tr><th>ASSIGNMENT</th><th>COURSE</th><th>DUE DATE</th><th>TIME LEFT</th><th>STATUS</th></tr></thead><tbody id="assignmentTable">
+          <tr data-status="urgent"><td><strong>Neural Network Implementation</strong><small>Practical task</small></td><td>Artificial Intelligence</td><td>Dec 03, 2026</td><td>2 days</td><td><span class="priority high">Not submitted</span></td></tr>
+          <tr data-status="urgent"><td><strong>Data Cleaning Report</strong><small>Assignment 02</small></td><td>Data Science</td><td>Dec 05, 2026</td><td>4 days</td><td><span class="priority medium">Not submitted</span></td></tr>
+          <tr data-status="upcoming"><td><strong>Process Management Exercises</strong><small>Homework</small></td><td>Operating Systems</td><td>Dec 08, 2026</td><td>7 days</td><td><span class="priority low">Not submitted</span></td></tr>
+          <tr data-status="upcoming"><td><strong>Network Layers Quiz</strong><small>Online quiz</small></td><td>Computer Networks</td><td>Dec 12, 2026</td><td>11 days</td><td><span class="priority low">Upcoming</span></td></tr>
+        </tbody></table></div></div>
+      </section>
+
+      <section class="page" id="lecturesPage">
+        <div class="page-heading"><div><p class="eyebrow">LEARN ANYWHERE</p><h1>Lectures</h1><p class="subheading">Pick up where you left off.</p></div></div>
+        <div class="resource-list">
+          <div class="resource-row"><span class="file-type video">▶</span><div><strong>Introduction to Neural Networks</strong><small>Artificial Intelligence · Lecture 06 · 42 min</small></div><span class="resource-date">Today</span><button class="outline-button demo-action">Open lecture</button></div>
+          <div class="resource-row"><span class="file-type video">▶</span><div><strong>Data Preprocessing Techniques</strong><small>Data Science · Lecture 05 · 35 min</small></div><span class="resource-date">Yesterday</span><button class="outline-button demo-action">Open lecture</button></div>
+          <div class="resource-row"><span class="file-type video">▶</span><div><strong>Process Scheduling</strong><small>Operating Systems · Lecture 04 · 51 min</small></div><span class="resource-date">Nov 27</span><button class="outline-button demo-action">Open lecture</button></div>
+        </div>
+      </section>
+
+      <section class="page" id="filesPage">
+        <div class="page-heading"><div><p class="eyebrow">YOUR STUDY MATERIALS</p><h1>Files</h1><p class="subheading">Course documents and resources, organized for quick access.</p></div><span class="pill-success large-pill">☁ Cloud synced</span></div>
+        <div class="filter-row"><div class="search-box">⌕ <input id="fileSearch" type="search" placeholder="Search files..."></div><select id="fileFilter"><option value="all">All file types</option><option value="pdf">PDF</option><option value="doc">Documents</option><option value="ppt">Slides</option></select></div>
+        <div class="resource-list" id="fileList">
+          <div class="resource-row" data-type="pdf"><span class="file-type pdf">PDF</span><div><strong>Week 6 - Lecture Slides.pdf</strong><small>Operating Systems · 2.4 MB</small></div><span class="resource-date">Today</span><button class="outline-button demo-action">Preview</button></div>
+          <div class="resource-row" data-type="ppt"><span class="file-type ppt">PPT</span><div><strong>Neural Networks - Chapter 4.pptx</strong><small>Artificial Intelligence · 5.1 MB</small></div><span class="resource-date">Yesterday</span><button class="outline-button demo-action">Preview</button></div>
+          <div class="resource-row" data-type="doc"><span class="file-type doc">DOC</span><div><strong>Data Analysis Instructions.docx</strong><small>Data Science · 840 KB</small></div><span class="resource-date">Nov 28</span><button class="outline-button demo-action">Preview</button></div>
+        </div>
+        <div class="offline-note"><span>☁</span><div><strong>Access your files anywhere</strong><p>This is a visual demo. Offline access and real cloud synchronization are not connected yet.</p></div></div>
+      </section>
+
+      <section class="page" id="notificationsPage">
+        <div class="page-heading"><div><p class="eyebrow">NEVER MISS AN UPDATE</p><h1>Notifications</h1><p class="subheading">New lectures, assignments, quizzes and course files.</p></div><button class="text-button" id="markRead">Mark all as read</button></div>
+        <div class="resource-list notification-list">
+          <div class="resource-row unread"><span class="activity-icon purple">▤</span><div><strong>New lecture uploaded</strong><small>Introduction to Neural Networks · Artificial Intelligence</small></div><span class="resource-date">18 min ago</span></div>
+          <div class="resource-row unread"><span class="activity-icon orange">☑</span><div><strong>New assignment posted</strong><small>Data Cleaning Report · Data Science</small></div><span class="resource-date">2 hours ago</span></div>
+          <div class="resource-row"><span class="activity-icon blue">▧</span><div><strong>New file added</strong><small>Week 6 - Lecture Slides.pdf · Operating Systems</small></div><span class="resource-date">Yesterday</span></div>
+        </div>
+        <div class="reminder-info"><strong>Deadline reminder schedule</strong><p>In the full system, reminders are scheduled 48 hours, 24 hours, 6 hours and 1 hour before each deadline.</p><div class="reminder-chips"><span>48 hours</span><span>24 hours</span><span>6 hours</span><span>1 hour</span></div></div>
+      </section>
+
+      <section class="page" id="settingsPage">
+        <div class="page-heading"><div><p class="eyebrow">PERSONALIZE YOUR SPACE</p><h1>Settings</h1><p class="subheading">Manage your demo preferences.</p></div></div>
+        <div class="panel settings-panel"><h2>Notification preferences</h2><label class="setting-row"><span><strong>New course updates</strong><small>Get notified when a lecture, quiz or file is posted.</small></span><input type="checkbox" checked></label><label class="setting-row"><span><strong>Deadline reminders</strong><small>Receive reminders before assignment deadlines.</small></span><input type="checkbox" checked></label><label class="setting-row"><span><strong>Cloud sync status</strong><small>Show synchronization status in your workspace.</small></span><input type="checkbox" checked></label></div>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>

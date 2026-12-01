@@ -3,10 +3,47 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cloud Computing Project</title>
+  <title>Water Points</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Cloud Computing Project</h1>
-  <p>The website is running on Azure.</p>
+  <header>
+    <h1>Water Points</h1>
+    <p>Find water distribution points and truck schedules</p>
+  </header>
+
+  <main>
+    <input type="search" id="search" placeholder="Search by name or area" aria-label="Search">
+
+    <section id="list"></section>
+    <p id="empty" hidden>No water points found.</p>
+
+    <section class="card">
+      <h2>Add water point</h2>
+      <p class="note">Demo only: new entries disappear after refresh.</p>
+      <form id="form">
+        <label for="name">Point name</label>
+        <input id="name" required>
+
+        <label for="area">Area</label>
+        <input id="area" required>
+
+        <label for="time">Truck arrival time</label>
+        <input type="time" id="time" required>
+
+        <label for="status">Status</label>
+        <select id="status">
+          <option>Available</option>
+          <option>Unavailable</option>
+        </select>
+
+        <button type="submit">Add point</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>Sample data for testing only</footer>
+
+  <script src="app.js"></script>
 </body>
 </html>

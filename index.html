@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learning Continuity</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Learning Continuity</h1>
+    <p id="status">Online</p>
+  </header>
+
+  <nav>
+    <button class="tab active" data-tab="lessons">Lessons</button>
+    <button class="tab" data-tab="assignments">Assignments</button>
+    <button class="tab" data-tab="platforms">Platforms</button>
+    <button class="tab" data-tab="add">Add</button>
+  </nav>
+
+  <main>
+    <p id="message" role="status"></p>
+    <input type="search" id="search" placeholder="Search" aria-label="Search">
+
+    <section id="lessons"></section>
+    <section id="assignments" hidden></section>
+
+    <section id="platforms" hidden>
+      <div id="platformList"></div>
+
+      <form id="platformForm">
+        <h2>Link a platform</h2>
+        <p class="note">Paste the web address of your learning platform. Never enter your password here.</p>
+
+        <label for="platformName">Name</label>
+        <input id="platformName" placeholder="My university platform" required>
+
+        <label for="platformType">Type</label>
+        <select id="platformType">
+          <option>Moodle</option>
+          <option>Canvas</option>
+          <option>Google Classroom</option>
+          <option>Microsoft Teams</option>
+          <option>Other</option>
+        </select>
+
+        <label for="platformLink">Link</label>
+        <input type="url" id="platformLink" placeholder="https://" required>
+
+        <button type="submit">Add platform</button>
+      </form>
+    </section>
+
+    <section id="add" hidden>
+      <form id="form">
+        <h2 id="formTitle">Add content</h2>
+
+        <label for="type">Type</label>
+        <select id="type">
+          <option value="lesson">Lesson</option>
+          <option value="assignment">Assignment</option>
+        </select>
+
+        <label for="platform">Platform (optional)</label>
+        <select id="platform">
+          <option value="">None</option>
+        </select>
+
+        <label for="subject">Subject</label>
+        <input id="subject" required>
+
+        <label for="title">Title</label>
+        <input id="title" required>
+
+        <label for="text">Details</label>
+        <textarea id="text" rows="4" required></textarea>
+
+        <div id="dueBox" hidden>
+          <label for="due">Due date</label>
+          <input type="date" id="due">
+        </div>
+
+        <button type="submit">Save</button>
+        <button type="button" id="cancel" class="secondary" hidden>Cancel</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

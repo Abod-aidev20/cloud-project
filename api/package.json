@@ -1,0 +1,9 @@
+{
+  "name": "learning-api",
+  "version": "1.0.0",
+  "main": "items.js",
+  "dependencies": {
+    "@azure/cosmos": "^4.0.0",
+    "@azure/functions": "^4.5.0"
+  }
+}

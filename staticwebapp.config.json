@@ -1,6 +1,10 @@
 {
   "routes": [
     {
+      "route": "/api/me",
+      "allowedRoles": ["authenticated"]
+    },
+    {
       "route": "/api/*",
       "methods": ["POST", "PUT", "DELETE"],
       "allowedRoles": ["authenticated"]

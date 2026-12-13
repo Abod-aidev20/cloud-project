@@ -1,0 +1,14 @@
+{
+  "routes": [
+    {
+      "route": "/api/push/run",
+      "methods": ["POST"],
+      "allowedRoles": ["anonymous"]
+    },
+    {
+      "route": "/api/*",
+      "methods": ["POST", "PUT", "DELETE"],
+      "allowedRoles": ["authenticated"]
+    }
+  ]
+}
